@@ -1,1 +1,2 @@
-# hack-limbus
+--In Progress 
+--target : create a easy app that can change limbus animation or even skill 
